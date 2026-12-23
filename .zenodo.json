@@ -1,0 +1,57 @@
+{
+  "title": "Insomnia Contrastive FC: Analysis and figure code for cortical and thalamic hierarchies in insomnia",
+  "upload_type": "software",
+  "description": "<p>Python analysis and figure code for the manuscript <em>Cortical and thalamic hierarchies characterize individual connectome variation in insomnia</em>.</p><p>The scripts cover contrastive functional connectivity, cortical gradients, thalamocortical coupling, sensitivity analyses and figure generation. This software archive does not contain participant-level data. See README.md and FIGURE_INDEX.csv for input requirements.</p>",
+  "creators": [
+    {
+      "name": "Qin, Chaofeng",
+      "affiliation": "School of Psychology; Philosophy and Social Science Laboratory of Reading and Development in Children and Adolescents, South China Normal University, Guangzhou, China"
+    },
+    {
+      "name": "Li, Jianbing",
+      "affiliation": "Department of Psychiatry, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China"
+    },
+    {
+      "name": "Liu, Zhenxing",
+      "affiliation": "The Second Clinical Medical School of Guangdong Pharmaceutical University (Guangdong Second Provincial General Hospital), Guangzhou, China"
+    },
+    {
+      "name": "Wang, Yongli",
+      "affiliation": "The Second Clinical Medical School of Guangdong Pharmaceutical University (Guangdong Second Provincial General Hospital), Guangzhou, China"
+    },
+    {
+      "name": "Li, Wuming",
+      "affiliation": "Department of Medical Imaging, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China"
+    },
+    {
+      "name": "Yang, Jingping",
+      "affiliation": "Department of Medical Imaging, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China"
+    },
+    {
+      "name": "Jiang, Guihua",
+      "affiliation": "Department of Medical Imaging, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China"
+    },
+    {
+      "name": "Pleger, Burkhard",
+      "affiliation": "Department of Neurology, BG University Hospital Bergmannsheil, Ruhr-University Bochum, Bochum, Germany"
+    },
+    {
+      "name": "Wang, Bin A.",
+      "affiliation": "School of Psychology; Philosophy and Social Science Laboratory of Reading and Development in Children and Adolescents, South China Normal University, Guangzhou, China"
+    },
+    {
+      "name": "Li, Shumei",
+      "affiliation": "Department of Medical Imaging, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "insomnia",
+    "resting-state fMRI",
+    "functional connectivity",
+    "cortical gradients",
+    "thalamocortical coupling"
+  ]
+}
