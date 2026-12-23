@@ -1,0 +1,44 @@
+panel,access,description,data_or_aggregate_only,script_in_code
+F1a,Schematic,Workflow,,figures/F1/F1a.py
+F1b,Restricted,Fixed score versus SDS,statistics/fc_estimators.csv,figures/F1/F1b.py
+F1c,Public,"Outcome-specific OOF partial r, uncorrected",panels/F1c.csv,figures/F1/F1c.py
+F1d,Public,Three SDS associations plus AE versus primary score (partial r),panels/F1d.csv,figures/F1/F1d.py
+F2a,Schematic,Workflow,,figures/F2/F2a.py
+F2b,Public,Pearson correlation of observed measures,panels/F2b.csv,figures/F2/F2b.py
+F2c,Public,Standardized domain coefficients; sleep outcomes oriented to impairment,panels/F2c.csv,figures/F2/F2c.py
+F2d,Public,Standardized coefficients for the brain score,panels/F2d.csv,figures/F2/F2d.py
+F2e,Public,Predefined contrasts of coefficients,panels/F2e.csv,figures/F2/F2e.py
+F2f,Public,Unique semi-partial R squared,panels/F2f.csv,figures/F2/F2f.py
+F3a,Schematic,Workflow,,figures/F3/F3a.py
+F3b,Public,Group signed loading map on the Schaefer200 grid,panels/F3b.nii.gz,figures/F3/F3b.py
+F3c,Public,Mean signed edge weight,panels/F3c.csv,figures/F3/F3c.py
+F3d,Public,Mean absolute edge weight,panels/F3d.csv,figures/F3/F3d.py
+F3e,Public,Conditional bootstrap mean signed weight,panels/F3e.csv,figures/F3/F3e.py
+F3f,Public,"Network mean healthy-reference G1, x denotes order",panels/F3f.csv,figures/F3/F3f.py
+F3g,Public,Schaefer200 parcels: healthy G1 versus signed loading,panels/F3g.csv,figures/F3/F3g.py
+F3h,Restricted,Brain score versus G1 deviation,statistics/G1_brain_score.csv,figures/F3/F3h.py
+F4a,Schematic,Workflow,,figures/F4/F4a.py
+F4b,Public,Spearman rho across atlases for each family,panels/F4b.csv,figures/F4/F4b.py
+F4c,Public,"GCC versus brain score, joint partial r",panels/F4c.csv,figures/F4/F4c.py
+F4d,Public,Cortical-thalamic disjoint partial r,panels/F4d.csv,figures/F4/F4d.py
+F4e,Public,"GCC versus score controlling for cortical G1 deviation, partial r",panels/F4e.csv,figures/F4/F4e.py
+F4f,Schematic,Interpretive schematic,,figures/F4/F4f.py
+F5a,Schematic,Workflow,,figures/F5/F5a.py
+F5b,Public,Cortical cross-half partial r by direction and combined,panels/F5b.csv,figures/F5/F5b.py
+F5c,Public,Thalamic joint cross-half partial r,panels/F5c.csv,figures/F5/F5c.py
+F5d,Public,"Corrected subset of Fig. 5c, same scale",panels/F5d.csv,figures/F5/F5d.py
+S1a,Public,Within-scan reliability coefficients,panels/S1a.csv,figures/S1/S1a.py
+S1b,Public,Mean window-to-full score correlation by TR count,panels/S1b.csv,figures/S1/S1b.py
+S1c,Public,Window and motion checks; full SDS r as displayed,panels/S1c.csv,figures/S1/S1c.py
+S2a,Public,"FC estimator versus SDS, partial r",panels/S2a.csv,figures/S2/S2a.py
+S2b,Public,Spearman rho between edge-loading maps,panels/S2b.csv,figures/S2/S2b.py
+S3a,Public,Spatial null z for signed loadings,panels/S3a.csv,figures/S3/S3a.py
+S3b,Public,Conditional spatial null z for signed loadings,panels/S3b.csv,figures/S3/S3b.py
+S4a,Public,"AAL3 nucleus by network, partial r",panels/S4a.csv,figures/S4/S4a.py
+S4b,Public,"Morel nucleus by network, partial r",panels/S4b.csv,figures/S4/S4b.py
+S4c,Public,"Matched family and network pairs: x = AAL3 r, y = Morel r",panels/S4c.csv,figures/S4/S4c.py
+S5a,Public,"No-GSR mean Fisher z, not back-transformed r",panels/S5a.csv,figures/S5/S5a.py
+S5b,Public,OOF partial r per model,panels/S5b.csv,figures/S5/S5b.py
+S5c,Public,"Within-scan ICC(2,1) per model",panels/S5c.csv,figures/S5/S5c.py
+S6a,Public,Network partial r controlling GCC and other networks,panels/S6a.csv,figures/S6/S6a.py
+S6b,Public,GCC partial r controlling network and other networks,panels/S6b.csv,figures/S6/S6b.py

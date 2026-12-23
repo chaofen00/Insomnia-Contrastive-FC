@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript when using the code."
+type: software
+title: "Insomnia Contrastive FC"
+authors:
+  - family-names: Qin
+    given-names: Chaofeng
+license: MIT
+abstract: "Python code for contrastive functional connectivity, cortical gradients and thalamocortical coupling in insomnia."
+keywords:
+  - insomnia
+  - resting-state fMRI
+  - functional connectivity
+  - cortical gradients
+  - thalamus
+references:
+  - type: unpublished
+    title: "Cortical and thalamic hierarchies characterize individual connectome variation in insomnia"
+    authors:
+      - family-names: Qin
+        given-names: Chaofeng
+      - family-names: Li
+        given-names: Jianbing
+      - family-names: Liu
+        given-names: Zhenxing
+      - family-names: Wang
+        given-names: Yongli
+      - family-names: Li
+        given-names: Wuming
+      - family-names: Yang
+        given-names: Jingping
+      - family-names: Jiang
+        given-names: Guihua
+      - family-names: Pleger
+        given-names: Burkhard
+      - family-names: Wang
+        given-names: "Bin A."
+      - family-names: Li
+        given-names: Shumei

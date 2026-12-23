@@ -1,0 +1,10 @@
+# Tested public rendering environment: CPython 3.12.6
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+matplotlib==3.10.1
+seaborn==0.13.2
+Pillow==11.1.0
+nibabel==5.3.2
+nilearn==0.11.1
+scikit-learn==1.7.0

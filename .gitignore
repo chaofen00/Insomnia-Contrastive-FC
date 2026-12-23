@@ -1,0 +1,30 @@
+# Track only repository source, documentation and the two public indexes.
+# Keep Data/, clinical records, images, fitted outputs, environments and secrets out.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/ANALYSIS.md
+!/CITATION.cff
+!/LICENSE
+!/requirements.txt
+!/FIGURE_INDEX.csv
+!/analysis_environments.csv
+!/SHA256SUMS.txt
+!/render.py
+!/verify.py
+!/analysis/
+!/analysis/*.py
+!/figures/
+!/figures/F1/
+!/figures/F2/
+!/figures/F3/
+!/figures/F4/
+!/figures/F5/
+!/figures/S1/
+!/figures/S2/
+!/figures/S3/
+!/figures/S4/
+!/figures/S5/
+!/figures/S6/
+!/figures/*/*.py
